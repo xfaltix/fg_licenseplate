@@ -1,0 +1,149 @@
+@font-face {
+    font-family: 'GlNummernschildMtl-LrZZ';
+    src: url('GlNummernschildMtl-LrZZ.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: none;
+    width: 800px;
+    height: 500px;
+    background-image: url(bg.png);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    color: white;
+    position: relative;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.header i {
+    font-size: 28px;
+    margin-right: 10px;
+}
+
+.vertical-line {
+    width: 1px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.3);
+    margin: 0 10px;
+}
+
+.header .title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header .title .servername {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #a0a0a0;
+}
+
+.header .title .label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.icon {
+    width: 40px; 
+    height: auto;
+    vertical-align: middle;
+}
+
+.close-btn {
+    position: absolute;
+    right: 0;
+    padding: 3px 10px;
+    top: 0;
+    font-size: 24px;
+    background: none;
+    color: white;
+    cursor: pointer;
+}
+
+.plate-section {
+    position: relative;
+    width: 550px;
+    height: auto;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.plate-bg {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 25px;
+}
+
+input#plate {
+    position: absolute;
+    top: 57%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "GlNummernschildMtl-LrZZ";
+    font-size: 150px;
+    width: 530px;
+    outline: none;
+    border: none;
+    box-shadow: none;
+    align-items: center;
+    background: transparent;
+    color: #0000a5;
+    text-align: center;
+    z-index: 2;
+}
+
+::placeholder{
+    color: #00007763;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+button {
+    margin: 10px;
+    padding: 10px 50px;
+    font-size: 16px;
+    border: none;
+    color: white;
+    border-radius: 0.25vh;
+    background: transparent;
+    border: 0.1vh solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 1.7vh #ffffff26 inset;
+    cursor: pointer;
+    transition: 0.2s ease-in;
+}
+
+button i {
+    margin-right: 8px;
+}
+
+button:hover {
+  box-shadow:
+    0 0 3vh #380303 inset,
+    0 0 1.7vh #c11717;
+  background: #9c1414;
+  border: 0.1vh solid transparent;
+}

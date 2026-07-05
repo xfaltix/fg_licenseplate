@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>FG Carplate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+    <div class="container">
+<div class="header">
+<img src="kennzeichenicon.png" alt="Kennzeichen Icon" class="icon" />
+
+    <div class="vertical-line"></div>
+
+    <div class="title">
+        <span class="servername">PANDORA-V</span>
+        <span class="label">Kennzeichen</span>
+    </div>
+
+    <button class="close-btn" onclick="closeUI()">×</button>
+</div>
+
+        <div class="plate-section">
+            <img src="kennzeichen.jpg" alt="Plate Background" class="plate-bg">
+            <input type="text" id="plate" maxlength="8" placeholder="ABC 123" />
+        </div>
+
+        <div class="buttons">
+            <button onclick="applyPlate()"><i class="fas fa-play"></i> Kennzeichen anbringen</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

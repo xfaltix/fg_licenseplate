@@ -1,0 +1,1 @@
+INSERT INTO items (name, label, weight) VALUES ('licenseplate', 'Kennzeichen', 1);
